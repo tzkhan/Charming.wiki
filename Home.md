@@ -231,5 +231,3 @@ The accompanying [Charming.Types](https://www.nuget.org/packages/Charming.Types)
 All related resources are grouped under a single namespace, for instance adding `using Charming.Types.KeyVault;` would bring into scope the `Vault` resource type (representing a keyvault) as well as all its child resource types such as `VaultSecret`, `VaultAccessPolicy`, etc.
 
 Note that the resource type names follow the naming from Azure resource provider namespaces.
-
-All types are marked as `partial` so can be easily extended with new members if need be.
